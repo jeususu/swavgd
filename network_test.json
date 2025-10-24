@@ -1,0 +1,34 @@
+{
+  "network_info": {
+    "isp": "Cloudflare, Inc.",
+    "asn": "AS13335 Cloudflare, Inc.",
+    "connection_type": "Cloudflare CDN",
+    "cdn_detected": true,
+    "load_balancer": false
+  },
+  "dns_analysis": null,
+  "cdn_detection": null,
+  "server_analysis": null,
+  "ip_info": {
+    "ip": "104.16.132.229",
+    "location": {
+      "country": "Canada",
+      "country_code": "CA",
+      "region": "ON",
+      "city": "Toronto",
+      "latitude": 43.6532,
+      "longitude": -79.3832,
+      "timezone": "America/Toronto",
+      "isp": "Cloudflare, Inc.",
+      "asn": "AS13335 Cloudflare, Inc."
+    },
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Toronto",
+    "region": "ON",
+    "latitude": 43.6532,
+    "longitude": -79.3832,
+    "isp": "Cloudflare, Inc.",
+    "asn": "AS13335 Cloudflare, Inc."
+  }
+}

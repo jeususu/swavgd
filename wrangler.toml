@@ -1,0 +1,51 @@
+# Cloudflare Workers Configuration
+# Deploy your URL Inspector API to Cloudflare Workers globally
+
+name = "url-inspector-api"
+main = "cloudflare-worker.js"
+compatibility_date = "2025-09-15"
+compatibility_flags = ["nodejs_compat"]
+
+# Worker type - standard for HTTP APIs
+workers_dev = true
+
+# Environment variables (add your own as needed)
+[vars]
+NODE_ENV = "production"
+API_VERSION = "1.0.0"
+
+# KV Namespace for rate limiting and caching (optional)
+# Uncomment and configure after creating a KV namespace
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "your-kv-namespace-id"
+
+# D1 Database binding (optional - for PostgreSQL replacement)
+# Uncomment and configure after creating a D1 database
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "url-inspector-db"
+# database_id = "your-database-id"
+
+# R2 Storage binding (optional - for file storage)
+# [[r2_buckets]]
+# binding = "STORAGE"
+# bucket_name = "url-inspector-storage"
+
+# Limits
+[limits]
+# CPU time per request (milliseconds)
+cpu_ms = 50000
+
+# Routes for custom domains (optional)
+# [[routes]]
+# pattern = "api.yourdomain.com/*"
+# custom_domain = true
+
+# Environment-specific settings
+[env.production]
+name = "url-inspector-api-prod"
+workers_dev = false
+
+[env.staging]
+name = "url-inspector-api-staging"

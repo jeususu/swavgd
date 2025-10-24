@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "environment": "replit",
+  "features": {
+    "database": false,
+    "rateLimit": true,
+    "monitoring": true,
+    "security": true
+  },
+  "timestamp": "2025-10-24T18:42:48.765Z",
+  "readme": "This file indicates the URL Inspector API is ready for use",
+  "api_endpoints": {
+    "status": "/api/status",
+    "inspect_single": "/api/inspect?url=https://example.com",
+    "inspect_batch": "POST /api/inspect",
+    "metrics": "/api/metrics"
+  },
+  "next_steps": [
+    "Visit /api/status to verify the API is running",
+    "Test with /api/inspect?url=https://github.com",
+    "Use the frontend interface for visual analysis",
+    "Check /api/metrics for system performance"
+  ]
+}

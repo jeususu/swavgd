@@ -1,0 +1,42 @@
+{
+  "seo_analysis": {
+    "meta_title_length": 180,
+    "meta_description_length": 126,
+    "h1_count": 9,
+    "has_canonical": true,
+    "has_robots_txt": false,
+    "has_sitemap": false,
+    "has_open_graph": true,
+    "has_twitter_cards": true,
+    "has_structured_data": true,
+    "image_alt_ratio": 50,
+    "seo_score": 80
+  },
+  "content_analysis": {
+    "word_count": 19113,
+    "images_count": 104,
+    "links_count": 160,
+    "external_links_count": 43,
+    "social_media_links": [
+      "facebook",
+      "twitter",
+      "instagram",
+      "linkedin"
+    ],
+    "contact_info_found": true
+  },
+  "meta": {
+    "title": "BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & AudioBritish Broadcasting CorporationBritish Broadcasting Corporation",
+    "description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more.",
+    "og_title": "BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
+    "og_description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more.",
+    "favicon_url": "https://static.files.bbci.co.uk/bbcdotcom/web/20250728-162205-9b8a2dcb37-web-2.26.0-8/favicon-32x32.png"
+  },
+  "structured_data": null,
+  "accessibility": {
+    "has_alt_text": false,
+    "color_contrast_issues": 0,
+    "heading_structure_valid": false,
+    "accessibility_score": 50
+  }
+}

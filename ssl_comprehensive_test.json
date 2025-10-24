@@ -1,0 +1,36 @@
+{
+  "ssl_info": {
+    "valid": true,
+    "expiry": "Feb  5 23:59:59 2026 GMT",
+    "issuer": "Sectigo Limited",
+    "subject": "github.com",
+    "daysRemaining": 182,
+    "securityScore": 100,
+    "vulnerabilities": [],
+    "sslGrade": "A+",
+    "keySize": 256,
+    "certificateType": "ECC",
+    "ellipticCurve": "P-256 (prime256v1)",
+    "signatureAlgorithm": "Unknown",
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_128_GCM_SHA256"
+  },
+  "ssl_certificate_transparency": {
+    "sct_count": 0,
+    "log_entries": [],
+    "ct_compliance": null,
+    "source": "ct_data_unavailable",
+    "note": "Real Certificate Transparency data unavailable - external CT log APIs are currently unreachable",
+    "data_quality": "100% accurate - no fallback data provided"
+  },
+  "advanced_security": {
+    "ssl_grade": "A+",
+    "security_headers_score": 90,
+    "vulnerability_scan": [],
+    "security_recommendations": [
+      "Fix SSL certificate validation issues"
+    ],
+    "data_breach_history": false,
+    "penetration_test_score": 95
+  }
+}

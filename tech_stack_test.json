@@ -1,0 +1,45 @@
+{
+  "technology_stack": {
+    "server_software": "cloudflare",
+    "framework": [
+      "React",
+      "Vue.js",
+      "Drupal"
+    ],
+    "cms": "Drupal",
+    "cdn": "Cloudflare",
+    "analytics": [
+      "Google Analytics"
+    ],
+    "javascript_libraries": [
+      "jQuery",
+      "Bootstrap",
+      "Lodash",
+      "Axios",
+      "D3.js",
+      "Chart.js",
+      "Three.js"
+    ],
+    "programming_language": "PHP",
+    "database_type": null,
+    "hosting_provider": "Cloudflare",
+    "ssl_provider": null,
+    "dns_provider": null,
+    "email_service": null,
+    "payment_processors": [],
+    "third_party_integrations": [
+      "Intercom"
+    ],
+    "security_tools": [
+      "HSTS",
+      "CSP"
+    ],
+    "performance_tools": [
+      "Google Tag Manager",
+      "CDN Caching"
+    ]
+  },
+  "cms_detection": null,
+  "framework_analysis": null,
+  "hosting_analysis": null
+}

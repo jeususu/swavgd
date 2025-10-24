@@ -1,0 +1,17 @@
+{
+  "business_intelligence": {
+    "estimated_traffic": "Very Low",
+    "traffic_score": 0,
+    "traffic_indicators": [],
+    "content_freshness": "Unknown",
+    "days_since_update": null,
+    "update_frequency": "Rarely",
+    "market_position": "Emerging",
+    "business_type": "Unknown",
+    "monetization_methods": []
+  },
+  "social_media_analysis": null,
+  "traffic_estimation": null,
+  "competitor_analysis": null,
+  "market_analysis": null
+}

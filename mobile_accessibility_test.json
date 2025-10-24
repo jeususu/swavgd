@@ -1,0 +1,12 @@
+{
+  "mobile_friendly": true,
+  "accessibility": {
+    "has_alt_text": true,
+    "color_contrast_issues": 0,
+    "heading_structure_valid": true,
+    "accessibility_score": 100
+  },
+  "responsive_design": null,
+  "mobile_performance": null,
+  "usability_analysis": null
+}

@@ -1,0 +1,21 @@
+{
+  "performance_metrics": {
+    "page_speed_score": 90,
+    "overall_score": 90,
+    "performance_grade": "A+",
+    "total_load_time": 1966,
+    "dns_lookup_time": 1,
+    "tcp_connection_time": 854,
+    "tls_handshake_time": 440,
+    "server_response_time": 670,
+    "content_download_time": 1,
+    "page_size_bytes": 5070,
+    "first_contentful_paint": 589,
+    "largest_contentful_paint": 1376,
+    "cumulative_layout_shift": 0.05,
+    "time_to_interactive": 1769
+  },
+  "core_web_vitals": null,
+  "page_speed_insights": null,
+  "loading_analysis": null
+}

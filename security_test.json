@@ -1,0 +1,49 @@
+{
+  "security_analysis": {
+    "risk_score": 0,
+    "threat_types": [],
+    "malware_detected": false,
+    "phishing_detected": false,
+    "spam_detected": false,
+    "suspicious_patterns": [],
+    "blacklist_status": {
+      "google_safe_browsing": true,
+      "phishtank": true,
+      "spam_blocklists": true,
+      "verification_source": "trusted_domain_whitelist"
+    },
+    "security_headers_score": 80,
+    "security_recommendations": [
+      "Fix SSL certificate validation issues"
+    ],
+    "penetration_test_score": 95,
+    "trust_indicators": [
+      "Whitelisted legitimate domain",
+      "Verified safe by multiple sources",
+      "Strong security headers",
+      "No known threats"
+    ],
+    "brand_impersonation": {
+      "detected": false,
+      "target_brands": [],
+      "similarity_score": 0,
+      "visual_similarity": 0,
+      "domain_similarity": 0,
+      "typosquatting_detected": false,
+      "homograph_attack": false,
+      "suspicious_keywords": [],
+      "note": "Legitimate domain - no impersonation analysis performed"
+    },
+    "threat_intelligence": {
+      "malicious_reputation": false,
+      "threat_categories": [],
+      "last_seen_malicious": null,
+      "threat_feeds": [],
+      "ioc_matches": []
+    }
+  },
+  "threat_intelligence": null,
+  "vulnerability_scan": null,
+  "brand_monitoring": null,
+  "malware_analysis": null
+}

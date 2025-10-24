@@ -1,0 +1,71 @@
+{
+  "success": true,
+  "results": [
+    {
+      "url": "https://example.org",
+      "final_url": "https://example.org",
+      "http_status": 0,
+      "latency_ms": 10965,
+      "redirect_chain": [],
+      "ip_address": "",
+      "ip_geolocation": {
+        "country": "Unknown",
+        "country_code": "XX"
+      },
+      "ssl_valid": false,
+      "ssl_security_score": 0,
+      "ssl_vulnerabilities": [
+        "Failed to fetch URL"
+      ],
+      "advanced_security": {
+        "ssl_grade": "F",
+        "security_headers_score": 0,
+        "vulnerability_scan": [
+          "Failed to fetch URL"
+        ],
+        "security_recommendations": [
+          "Enable HTTPS",
+          "Install valid SSL certificate"
+        ],
+        "data_breach_history": false,
+        "penetration_test_score": 0
+      },
+      "headers": {},
+      "meta": {},
+      "mobile_friendly": false,
+      "network_info": {
+        "isp": "Unknown",
+        "asn": "Unknown",
+        "connection_type": "Unknown",
+        "cdn_detected": false,
+        "load_balancer": false
+      },
+      "security_analysis": {
+        "risk_score": 100,
+        "threat_types": [
+          "Connection failed"
+        ],
+        "malware_detected": false,
+        "phishing_detected": false,
+        "spam_detected": false,
+        "suspicious_patterns": [
+          "Failed to fetch URL"
+        ]
+      },
+      "performance_metrics": {
+        "total_load_time": 10965
+      },
+      "technology_stack": {},
+      "historical_data": {
+        "last_checked": "2025-08-08T07:09:16.174Z"
+      },
+      "blocked_country": false,
+      "blocked_reason": "none",
+      "malicious_signals": false,
+      "scan_timestamp": "2025-08-08T07:09:16.174Z"
+    }
+  ],
+  "total_processed": 1,
+  "processing_time_ms": 10970,
+  "scan_id": "170078f6-ffb2-46d3-bac5-2ea71b630379"
+}

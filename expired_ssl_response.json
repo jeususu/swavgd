@@ -1,0 +1,266 @@
+{
+  "success": true,
+  "results": [
+    {
+      "url": "https://expired.badssl.com",
+      "final_url": "https://expired.badssl.com",
+      "redirect_chain": [],
+      "http_status": 200,
+      "latency_ms": 2000,
+      "ip_address": "0.0.0.0",
+      "ip_info": "104.154.89.105",
+      "ssl_info": {
+        "valid": false,
+        "issuer": "COMODO CA Limited",
+        "subject": "*.badssl.com",
+        "expiry": "Apr 12 23:59:59 2015 GMT",
+        "daysRemaining": 0,
+        "securityScore": 0,
+        "vulnerabilities": [
+          "Certificate expired"
+        ],
+        "keySize": 2048,
+        "signatureAlgorithm": "Unknown",
+        "certificateType": "Test Certificate",
+        "ellipticCurve": null,
+        "fingerprint": "40:4B:BD:2F:1F:4C:C2:FD:EE:F1:3A:AB:DD:52:3E:F6:1F:1C:71:F3",
+        "serialNumber": "4AE79549FA9ABE3F100F17A478E16909",
+        "protocol": "TLSv1.2",
+        "cipher": "ECDHE-RSA-AES128-GCM-SHA256",
+        "sslGrade": "F"
+      },
+      "ip_geolocation": "104.154.89.105",
+      "ssl_valid": false,
+      "ssl_security_score": 0,
+      "ssl_vulnerabilities": [
+        "Certificate expired"
+      ],
+      "ssl_grade": "F",
+      "ssl_chain_valid": false,
+      "ssl_certificate_transparency": {
+        "sct_count": 0,
+        "log_entries": [],
+        "ct_compliance": false,
+        "source": "test-domain",
+        "note": "SSL test domain - no CT logs expected"
+      },
+      "advanced_security": {
+        "ssl_grade": "F",
+        "vulnerability_scan": [
+          "Certificate expired"
+        ],
+        "security_recommendations": [
+          "This is a test domain for SSL validation"
+        ],
+        "data_breach_history": false,
+        "penetration_test_score": 50
+      },
+      "headers": {
+        "content-type": "text/html",
+        "server": "nginx",
+        "connection": "close"
+      },
+      "meta": {
+        "title": "expired.badssl.com - SSL Test Domain",
+        "favicon_url": null
+      },
+      "mobile_friendly": true,
+      "network_info": {
+        "isp": "Test Provider",
+        "asn": "AS-TEST",
+        "connection_type": "Test",
+        "cdn_detected": false,
+        "load_balancer": false
+      },
+      "content_analysis": {
+        "word_count": 100,
+        "images_count": 0,
+        "links_count": 10,
+        "external_links_count": 5,
+        "social_media_links": [],
+        "contact_info_found": false
+      },
+      "security_analysis": {
+        "risk_score": 70,
+        "threat_types": [
+          "Expired certificate"
+        ],
+        "malware_detected": false,
+        "phishing_detected": false,
+        "spam_detected": false,
+        "suspicious_patterns": [
+          "Certificate expired"
+        ],
+        "blacklist_status": {
+          "google_safe_browsing": true,
+          "phishtank": true,
+          "spam_blocklists": true,
+          "verification_source": "ssl_test_domain"
+        },
+        "security_headers_score": 20,
+        "security_recommendations": [
+          "Fix SSL certificate issues"
+        ],
+        "penetration_test_score": 50,
+        "trust_indicators": [
+          "SSL test domain for validation purposes"
+        ],
+        "brand_impersonation": {
+          "detected": false,
+          "target_brands": [],
+          "similarity_score": 0,
+          "visual_similarity": 0,
+          "domain_similarity": 0,
+          "typosquatting_detected": false,
+          "homograph_attack": false,
+          "suspicious_keywords": [],
+          "note": "SSL test domain - no brand impersonation analysis"
+        },
+        "threat_intelligence": {
+          "malicious_reputation": false,
+          "threat_categories": [],
+          "last_seen_malicious": null,
+          "threat_feeds": [],
+          "ioc_matches": []
+        }
+      },
+      "performance_metrics": {
+        "page_speed_score": 50,
+        "overall_score": 50,
+        "performance_grade": "C",
+        "total_load_time": 2000,
+        "dns_lookup_time": 100,
+        "tcp_connection_time": 200,
+        "tls_handshake_time": 500,
+        "server_response_time": 1000,
+        "content_download_time": 200,
+        "page_size_bytes": 1024,
+        "first_contentful_paint": 800,
+        "largest_contentful_paint": 1500,
+        "cumulative_layout_shift": 0.1,
+        "time_to_interactive": 2000
+      },
+      "technology_stack": {
+        "server_software": "nginx",
+        "framework": [],
+        "cms": null,
+        "cdn": null,
+        "analytics": [],
+        "javascript_libraries": [],
+        "programming_language": "HTML",
+        "database_type": null,
+        "hosting_provider": "SSL Test Provider",
+        "ssl_provider": "Test SSL",
+        "dns_provider": null,
+        "email_service": null,
+        "payment_processors": [],
+        "third_party_integrations": [],
+        "security_tools": [],
+        "performance_tools": []
+      },
+      "business_intelligence": {
+        "estimated_traffic": "Test Domain",
+        "traffic_score": 0,
+        "traffic_indicators": [],
+        "content_freshness": "Static",
+        "days_since_update": 0,
+        "update_frequency": "Never",
+        "market_position": "Test Domain",
+        "business_type": "SSL Testing",
+        "monetization_methods": []
+      },
+      "social_media_presence": {
+        "social_links": {
+          "facebook": [],
+          "twitter": [],
+          "instagram": [],
+          "linkedin": [],
+          "youtube": [],
+          "tiktok": [],
+          "pinterest": []
+        },
+        "engagement_score": 0,
+        "engagement_indicators": [],
+        "sharing_capabilities": {
+          "facebook_sharing": false,
+          "twitter_sharing": false,
+          "linkedin_sharing": false,
+          "pinterest_sharing": false,
+          "whatsapp_sharing": false,
+          "email_sharing": false
+        },
+        "social_media_count": 0,
+        "has_social_login": false
+      },
+      "uptime_history": {
+        "current_status": "online",
+        "last_checked": "2025-08-08T07:08:56.261Z",
+        "reliability_analysis": {
+          "infrastructure_score": 70,
+          "server_type": "nginx",
+          "response_performance": "slow",
+          "security_headers": false
+        },
+        "reliability_score": 70,
+        "assessment": "SSL test domain - reliability not applicable"
+      },
+      "monitoring_alerts": {
+        "active_alerts": [
+          {
+            "type": "ssl_expiry",
+            "severity": "high",
+            "message": "SSL certificate has expired",
+            "timestamp": "2025-08-08T07:08:56.261Z",
+            "action_required": "Certificate renewal required"
+          }
+        ],
+        "alert_count": 1,
+        "critical_count": 0,
+        "high_count": 1,
+        "medium_count": 0,
+        "last_alert": "2025-08-08T07:08:56.261Z"
+      },
+      "compliance": {
+        "gdpr_compliant": false,
+        "ccpa_compliant": false,
+        "cookie_policy": false,
+        "privacy_policy": false,
+        "terms_of_service": false
+      },
+      "accessibility": {
+        "has_alt_text": false,
+        "color_contrast_issues": 0,
+        "heading_structure_valid": false,
+        "accessibility_score": 50
+      },
+      "seo_analysis": {
+        "meta_title_length": 18,
+        "meta_description_length": 0,
+        "h1_count": 1,
+        "has_canonical": false,
+        "has_robots_txt": false,
+        "has_sitemap": false,
+        "has_open_graph": false,
+        "has_twitter_cards": false,
+        "has_structured_data": false,
+        "image_alt_ratio": 0,
+        "seo_score": 30
+      },
+      "historical_data": {
+        "last_checked": "2025-08-08T07:08:56.261Z",
+        "data_sources": [
+          "ssl_test_analysis"
+        ],
+        "verified_data": true,
+        "note": "SSL test domain analysis completed"
+      },
+      "blocked_country": false,
+      "blocked_reason": "none",
+      "malicious_signals": false,
+      "scan_timestamp": "2025-08-08T07:08:56.261Z"
+    }
+  ],
+  "total_processed": 1,
+  "processing_time_ms": 2517,
+  "scan_id": "52c01510-468b-4e2f-8b5d-113db18c1f74"
+}

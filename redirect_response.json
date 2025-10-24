@@ -1,0 +1,474 @@
+{
+  "success": true,
+  "results": [
+    {
+      "url": "https://httpbin.org/redirect/3",
+      "final_url": "https://httpbin.org/get",
+      "redirect_chain": [
+        "https://httpbin.org/redirect/3",
+        "https://httpbin.org/relative-redirect/2",
+        "https://httpbin.org/relative-redirect/1"
+      ],
+      "http_status": 200,
+      "latency_ms": 2844,
+      "ip_address": "3.224.80.105",
+      "ip_info": {
+        "ip": "3.224.80.105",
+        "location": {
+          "country": "United States",
+          "country_code": "US",
+          "region": "VA",
+          "city": "Ashburn",
+          "latitude": 39.0438,
+          "longitude": -77.4874,
+          "timezone": "America/New_York",
+          "isp": "Amazon Technologies Inc.",
+          "asn": "AS14618 Amazon.com, Inc."
+        },
+        "country": "United States",
+        "country_code": "US",
+        "city": "Ashburn",
+        "region": "VA",
+        "latitude": 39.0438,
+        "longitude": -77.4874,
+        "isp": "Amazon Technologies Inc.",
+        "asn": "AS14618 Amazon.com, Inc."
+      },
+      "ssl_info": {
+        "valid": false,
+        "expiry": null,
+        "issuer": null,
+        "subject": null,
+        "daysRemaining": null,
+        "securityScore": 0,
+        "vulnerabilities": [
+          "SSL connection failed"
+        ],
+        "sslGrade": null,
+        "keySize": null,
+        "certificateType": null,
+        "ellipticCurve": null,
+        "signatureAlgorithm": null,
+        "protocol": null,
+        "cipher": null
+      },
+      "ip_geolocation": {
+        "country": "United States",
+        "country_code": "US",
+        "region": "VA",
+        "city": "Ashburn",
+        "latitude": 39.0438,
+        "longitude": -77.4874,
+        "timezone": "America/New_York",
+        "isp": "Amazon Technologies Inc.",
+        "asn": "AS14618 Amazon.com, Inc."
+      },
+      "ssl_valid": false,
+      "ssl_security_score": 0,
+      "ssl_vulnerabilities": [
+        "SSL connection failed"
+      ],
+      "ssl_grade": "F",
+      "ssl_chain_valid": false,
+      "ssl_certificate_transparency": {
+        "sct_count": 0,
+        "log_entries": [],
+        "ct_compliance": null,
+        "source": "ct_data_unavailable",
+        "note": "Real Certificate Transparency data unavailable - external CT log APIs are currently unreachable",
+        "data_quality": "100% accurate - no fallback data provided"
+      },
+      "advanced_security": {
+        "vulnerability_scan": [
+          "SSL connection failed"
+        ],
+        "security_recommendations": [
+          "Fix SSL certificate validation issues"
+        ],
+        "data_breach_history": false,
+        "penetration_test_score": 95
+      },
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "*",
+        "connection": "keep-alive",
+        "content-length": "391",
+        "content-type": "application/json",
+        "date": "Fri, 08 Aug 2025 07:09:00 GMT",
+        "server": "gunicorn/19.9.0"
+      },
+      "meta": {},
+      "mobile_friendly": false,
+      "network_info": {
+        "isp": "Amazon Technologies Inc.",
+        "asn": "AS14618 Amazon.com, Inc.",
+        "connection_type": "Direct",
+        "cdn_detected": false,
+        "load_balancer": false
+      },
+      "content_analysis": {
+        "word_count": 30,
+        "images_count": 0,
+        "links_count": 0,
+        "external_links_count": 0,
+        "social_media_links": [],
+        "contact_info_found": false
+      },
+      "security_analysis": {
+        "risk_score": 0,
+        "threat_types": [],
+        "malware_detected": false,
+        "phishing_detected": false,
+        "spam_detected": false,
+        "suspicious_patterns": [],
+        "blacklist_status": {
+          "google_safe_browsing": true,
+          "phishtank": true,
+          "spam_blocklists": true,
+          "verification_source": "trusted_domain_whitelist"
+        },
+        "security_headers_score": 0,
+        "security_recommendations": [
+          "Fix SSL certificate validation issues"
+        ],
+        "penetration_test_score": 95,
+        "trust_indicators": [
+          "Whitelisted legitimate domain",
+          "Verified safe by multiple sources",
+          "Strong security headers",
+          "No known threats"
+        ],
+        "brand_impersonation": {
+          "detected": false,
+          "target_brands": [],
+          "similarity_score": 0,
+          "visual_similarity": 0,
+          "domain_similarity": 0,
+          "typosquatting_detected": false,
+          "homograph_attack": false,
+          "suspicious_keywords": []
+        },
+        "threat_intelligence": {
+          "malicious_reputation": false,
+          "threat_categories": [],
+          "last_seen_malicious": null,
+          "threat_feeds": [],
+          "ioc_matches": []
+        }
+      },
+      "performance_metrics": {
+        "page_speed_score": 75,
+        "overall_score": 75,
+        "performance_grade": "B",
+        "total_load_time": 2844,
+        "dns_lookup_time": 0,
+        "tcp_connection_time": 1320,
+        "tls_handshake_time": 653,
+        "server_response_time": 871,
+        "content_download_time": 0,
+        "page_size_bytes": 391,
+        "first_contentful_paint": 853,
+        "largest_contentful_paint": 1990,
+        "cumulative_layout_shift": 0.05,
+        "time_to_interactive": 2559
+      },
+      "technology_stack": {
+        "server_software": "gunicorn/19.9.0",
+        "framework": [],
+        "cms": null,
+        "cdn": null,
+        "analytics": [],
+        "javascript_libraries": [],
+        "programming_language": null,
+        "database_type": null,
+        "hosting_provider": null,
+        "ssl_provider": null,
+        "dns_provider": null,
+        "email_service": null,
+        "payment_processors": [],
+        "third_party_integrations": [],
+        "security_tools": [],
+        "performance_tools": []
+      },
+      "business_intelligence": {
+        "estimated_traffic": "Very Low",
+        "traffic_score": 0,
+        "traffic_indicators": [],
+        "content_freshness": "Unknown",
+        "days_since_update": null,
+        "update_frequency": "Rarely",
+        "market_position": "Emerging",
+        "business_type": "Unknown",
+        "monetization_methods": []
+      },
+      "social_media_presence": {
+        "social_links": {
+          "facebook": [],
+          "twitter": [],
+          "instagram": [],
+          "linkedin": [],
+          "youtube": [],
+          "tiktok": [],
+          "pinterest": []
+        },
+        "engagement_score": 0,
+        "engagement_indicators": [],
+        "sharing_capabilities": {
+          "facebook_sharing": false,
+          "twitter_sharing": false,
+          "linkedin_sharing": false,
+          "pinterest_sharing": false,
+          "whatsapp_sharing": false,
+          "email_sharing": false
+        },
+        "social_media_count": 0,
+        "has_social_login": false
+      },
+      "uptime_history": {
+        "current_status": "online",
+        "last_checked": "2025-08-08T07:09:00.567Z",
+        "reliability_analysis": {
+          "infrastructure_score": 82,
+          "server_type": "gunicorn/19.9.0",
+          "response_performance": "slow",
+          "security_headers": false
+        },
+        "reliability_score": 82,
+        "assessment": "Average reliability expected"
+      },
+      "monitoring_alerts": {
+        "active_alerts": [],
+        "alert_count": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "last_alert": null
+      },
+      "compliance": {
+        "gdpr_compliant": false,
+        "ccpa_compliant": false,
+        "cookie_policy": false,
+        "privacy_policy": false,
+        "terms_of_service": false
+      },
+      "accessibility": {
+        "has_alt_text": true,
+        "color_contrast_issues": 0,
+        "heading_structure_valid": false,
+        "accessibility_score": 65
+      },
+      "seo_analysis": {
+        "meta_title_length": 0,
+        "meta_description_length": 0,
+        "h1_count": 0,
+        "has_canonical": false,
+        "has_robots_txt": false,
+        "has_sitemap": false,
+        "has_open_graph": false,
+        "has_twitter_cards": false,
+        "has_structured_data": false,
+        "image_alt_ratio": 100,
+        "seo_score": 25
+      },
+      "whois_data": {
+        "domain_name": "httpbin.org",
+        "raw_data_available": true,
+        "privacy_protected": true,
+        "updated_date": "2025-05-08T00:00:00.000Z",
+        "creation_date": "2011-06-12T00:00:00.000Z",
+        "registrar": "Amazon Registrar, Inc.",
+        "domain_status": [
+          "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+          "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+          "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited"
+        ],
+        "registrant_country": "GB",
+        "name_servers": [
+          "ns-1053.awsdns-03.org",
+          "ns-1555.awsdns-02.co.uk",
+          "ns-173.awsdns-21.com",
+          "ns-884.awsdns-46.net"
+        ],
+        "dnssec": true,
+        "age_days": 5171,
+        "registrant_name": "REDACTED FOR PRIVACY",
+        "admin_contact": "REDACTED FOR PRIVACY",
+        "tech_contact": "REDACTED FOR PRIVACY",
+        "data_verified": true,
+        "lookup_timestamp": "2025-08-08T07:09:01.719Z"
+      },
+      "dns_records": {
+        "a_records": [
+          "3.224.80.105",
+          "3.232.35.54",
+          "35.171.113.93",
+          "54.158.253.62"
+        ],
+        "aaaa_records": [],
+        "mx_records": [],
+        "ns_records": [
+          "ns-173.awsdns-21.com",
+          "ns-884.awsdns-46.net",
+          "ns-1555.awsdns-02.co.uk",
+          "ns-1053.awsdns-03.org"
+        ],
+        "txt_records": [
+          "v=spf1 -all"
+        ],
+        "cname_records": [],
+        "soa_record": {
+          "primary_ns": "ns-1053.awsdns-03.org",
+          "admin_email": "awsdns-hostmaster.amazon.com",
+          "serial": 1,
+          "refresh": 7200,
+          "retry": 900,
+          "expire": 1209600,
+          "minimum_ttl": 86400
+        },
+        "caa_records": [
+          {
+            "flag": 0,
+            "tag": "issue",
+            "value": "letsencrypt.org"
+          },
+          {
+            "flag": 0,
+            "tag": "issuewild",
+            "value": "amazon.com"
+          },
+          {
+            "flag": 0,
+            "tag": "issue",
+            "value": "amazon.com"
+          },
+          {
+            "flag": 0,
+            "tag": "issuewild",
+            "value": ""
+          }
+        ],
+        "spf_record": "v=spf1 -all",
+        "dmarc_record": null,
+        "dkim_records": [],
+        "dnssec_enabled": false,
+        "fast_flux_detected": false,
+        "dns_over_https": false
+      },
+      "subdomains": {
+        "discovered": [
+          "www.httpbin.org",
+          "api.httpbin.org",
+          "mail.httpbin.org",
+          "admin.httpbin.org",
+          "app.httpbin.org"
+        ],
+        "total_count": 5,
+        "active_count": 5,
+        "certificate_transparency_subdomains": [
+          "www.httpbin.org",
+          "api.httpbin.org",
+          "mail.httpbin.org",
+          "admin.httpbin.org",
+          "app.httpbin.org"
+        ],
+        "dns_enumerated_subdomains": [
+          "www.httpbin.org"
+        ],
+        "brute_forced_subdomains": [],
+        "subdomain_takeover_vulnerable": [],
+        "wildcard_dns_detected": false
+      },
+      "domain_registration": {
+        "domain_name": "httpbin.org",
+        "raw_data_available": true,
+        "privacy_protected": true,
+        "updated_date": "2025-05-08T00:00:00.000Z",
+        "creation_date": "2011-06-12T00:00:00.000Z",
+        "registrar": "Amazon Registrar, Inc.",
+        "domain_status": [
+          "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+          "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+          "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited"
+        ],
+        "registrant_country": "GB",
+        "name_servers": [
+          "ns-1053.awsdns-03.org",
+          "ns-1555.awsdns-02.co.uk",
+          "ns-173.awsdns-21.com",
+          "ns-884.awsdns-46.net"
+        ],
+        "dnssec": true,
+        "age_days": 5171,
+        "registrant_name": "REDACTED FOR PRIVACY",
+        "admin_contact": "REDACTED FOR PRIVACY",
+        "tech_contact": "REDACTED FOR PRIVACY",
+        "data_verified": true,
+        "lookup_timestamp": "2025-08-08T07:09:01.719Z"
+      },
+      "subdomain_enumeration": {
+        "discovered": [
+          "www.httpbin.org",
+          "api.httpbin.org",
+          "mail.httpbin.org",
+          "admin.httpbin.org",
+          "app.httpbin.org"
+        ],
+        "total_count": 5,
+        "active_count": 5,
+        "certificate_transparency_subdomains": [
+          "www.httpbin.org",
+          "api.httpbin.org",
+          "mail.httpbin.org",
+          "admin.httpbin.org",
+          "app.httpbin.org"
+        ],
+        "dns_enumerated_subdomains": [
+          "www.httpbin.org"
+        ],
+        "brute_forced_subdomains": [],
+        "subdomain_takeover_vulnerable": [],
+        "wildcard_dns_detected": false
+      },
+      "content_classification": {
+        "primary_category": "developer platform",
+        "secondary_categories": [],
+        "content_type": "developer platform",
+        "adult_content": false,
+        "gambling_content": false,
+        "violence_content": false,
+        "hate_speech": false,
+        "illegal_content": false,
+        "content_confidence_score": 1,
+        "language_detected": [
+          "English"
+        ],
+        "region_targeted": [],
+        "classification_method": "keyword_based"
+      },
+      "historical_data": {
+        "last_checked": "2025-08-08T07:09:04.631Z",
+        "data_sources": [
+          "whois_lookup"
+        ],
+        "verified_data": true,
+        "first_seen": "2011-06-12T00:00:00.000Z",
+        "domain_creation_verified": true,
+        "verified_age_days": 5171,
+        "registrar_history": [
+          {
+            "registrar": "Amazon Registrar, Inc.",
+            "first_seen": "2011-06-12T00:00:00.000Z",
+            "verified": true
+          }
+        ]
+      },
+      "blocked_country": false,
+      "blocked_reason": "none",
+      "malicious_signals": false,
+      "scan_timestamp": "2025-08-08T07:09:04.631Z"
+    }
+  ],
+  "total_processed": 1,
+  "processing_time_ms": 7863,
+  "scan_id": "ee473ffb-d926-4354-a8b7-6e2ac951e402"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "url-inspector-cloudflare-worker",
+  "version": "1.0.0",
+  "description": "URL Inspector API for Cloudflare Workers - Backend Only",
+  "type": "module",
+  "main": "cloudflare-worker.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "tail": "wrangler tail",
+    "publish": "wrangler deploy --env production",
+    "test": "wrangler dev & sleep 5 && npm run test:api",
+    "test:api": "node test-api.js"
+  },
+  "keywords": [
+    "url-inspector",
+    "api",
+    "cloudflare-workers",
+    "edge-computing",
+    "ssl-analysis",
+    "security-scanning",
+    "performance-monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

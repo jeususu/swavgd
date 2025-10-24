@@ -1,0 +1,14 @@
+{
+  "compliance": {
+    "gdpr_compliant": false,
+    "ccpa_compliant": true,
+    "cookie_policy": true,
+    "privacy_policy": false,
+    "terms_of_service": true
+  },
+  "privacy_policy": null,
+  "terms_of_service": null,
+  "gdpr_compliance": null,
+  "legal_analysis": null,
+  "cookie_analysis": null
+}
